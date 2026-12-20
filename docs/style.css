@@ -1,0 +1,35 @@
+.bloom #cinema {
+  background:
+    linear-gradient(90deg, #230f37aa, transparent 70%), linear-gradient(0deg, #36143a6b, transparent 59%);
+}
+#letters {
+  font-size: 26px;
+}
+#track {
+  font-size: 12px;
+  opacity: 0.96;
+}
+#guide {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  background: #fff4bd;
+  width: 21px;
+  height: 17px;
+  clip-path: polygon(0 0, 100% 50%, 0 100%, 26% 50%);
+  filter: drop-shadow(0 1px 2px black);
+}
+#hint {
+  background: #3b234881;
+  padding: 7px 19px;
+  border: 1px solid #fff6;
+  border-radius: 30px;
+}
+@media (max-width: 600px) {
+  .bloom #cinema {
+    background: linear-gradient(0deg, #251038ca, transparent 77%);
+  }
+  .bloom h1 {
+    font-size: 12vw;
+  }
+}

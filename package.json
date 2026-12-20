@@ -1,0 +1,16 @@
+{
+  "name": "broom-bloom",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/game.js --bundle --minify --target=es2020 --legal-comments=eof --outfile=docs/game.js",
+    "dev": "npm run build -- --servedir=docs --watch"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
